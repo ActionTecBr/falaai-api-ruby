@@ -6,7 +6,7 @@
 | ---- | ---- | ----------- | ----- |
 | **interlocutor** | **String** | Exact speaker label from the dialog (e.g. &#39;Speaker 1&#39;) |  |
 | **name** | **String** | Participant name (optional) | [optional] |
-| **role** | **String** | agent | client | bot (optional — omit/empty when unknown) | [optional] |
+| **role** | **String** | Role (always EN-US token): agent | client | bot | agent_requester | agent_custodian (optional — omit/empty when unknown) | [optional] |
 
 ## Example
 

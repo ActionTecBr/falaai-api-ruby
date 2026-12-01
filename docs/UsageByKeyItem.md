@@ -6,7 +6,7 @@
 | ---- | ---- | ----------- | ----- |
 | **key_id** | **String** | API key id |  |
 | **key_name** | **String** | API key name |  |
-| **total_credits** | **Integer** | Total credits consumed by the key |  |
+| **total_credits** | **Float** | Total credits consumed by the key |  |
 | **request_count** | **Integer** | Number of requests |  |
 | **last_used** | **String** | ISO 8601 of last use (null if never) | [optional] |
 

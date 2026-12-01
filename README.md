@@ -19,7 +19,7 @@ FalaAI is a set of **independent REST APIs**. You **do not** need FalaAI Transcr
 | An existing transcript | `FalaAI::AnalysisApi` — Diagnostic |
 | A transcript needing compliance analysis | `FalaAI::AnalysisApi` — Risk Audit |
 | An existing transcript needing both | Diagnostic + Risk Audit |
-| Your own STT provider (Whisper, Deepgram...) | Skip FalaAI Transcription |
+| Your own speech-to-text provider | Skip FalaAI Transcription |
 
 ```text
 Your STT                             ->  FalaAI Diagnostic  ->  FalaAI Risk Audit
@@ -156,7 +156,7 @@ FalaAI is **language-independent** - integrate at **any point** of your pipeline
 
 ## BYOT - Bring Your Own Transcription
 
-Already have speech-to-text (Whisper, Deepgram, AssemblyAI, your own)? **Skip Transcription** and send the text straight to **Diagnostic** and/or **Risk Audit**. You only pay for what you use.
+Already have speech-to-text (your own engine or provider)? **Skip Transcription** and send the text straight to **Diagnostic** and/or **Risk Audit**. You only pay for what you use.
 
 ## SDK surface (Ruby)
 
@@ -176,7 +176,7 @@ Already have speech-to-text (Whisper, Deepgram, AssemblyAI, your own)? **Skip Tr
 
 ## Examples
 
-Runnable examples in [`examples/`](https://github.com/ActionTecBr/falaai-api-ruby/tree/main/examples): `health.rb`, `transcribe.rb`, `diagnose.rb`, `audit.rb`, `whatsapp.rb`.
+Runnable examples in [`examples/`](https://github.com/ActionTecBr/falaai-api-ruby/tree/main/examples): `health.rb`, `transcribe.rb`, `diagnose.rb`, `audit.rb`, `whatsapp_preview.rb`, `whatsapp_periodo.rb`, `whatsapp_janelas.rb`.
 
 ## Authentication
 
@@ -208,7 +208,7 @@ end
 | Requirement | Version |
 |---|---|
 | Ruby | 2.7+ |
-| API | v1.21.67 |
+| API | v2.21.273 |
 
 ## Documentation
 
@@ -221,7 +221,7 @@ end
 
 ## Versioning
 
-Semantic versioning; the SDK version tracks the API version (`1.21.67`). See [CHANGELOG.md](CHANGELOG.md) and [Releases](https://github.com/ActionTecBr/falaai-api-ruby/releases).
+Semantic versioning; the SDK version tracks the API version (`2.21.273`). See [CHANGELOG.md](CHANGELOG.md) and [Releases](https://github.com/ActionTecBr/falaai-api-ruby/releases).
 
 ## Security
 
