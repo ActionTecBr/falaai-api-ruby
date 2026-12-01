@@ -53,3 +53,9 @@ git_push.sh
 # Lixeira (deletar/) e lockfile do bundler - NUNCA versionar (v1.27.0)
 deletar/
 Gemfile.lock
+# Harness interno de teste e metadata do gerador: LOCAL-ONLY (nao versionar)
+tests/e2e/
+examples/_FLUXO_TESTE_*.md
+.openapi-generator/
+.openapi-generator-ignore
+Dockerfile.e2e
